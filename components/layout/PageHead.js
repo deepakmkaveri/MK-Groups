@@ -48,6 +48,7 @@ const PageHead = ({
             <Head>
                 <title>{title}</title>
                 <meta name="description" content={descriptionText} />
+                <meta name="google-site-verification" content="yCm1Y9gNnEwb_4-9oYhuv2r3H3mOw_AK7ylisblVqTQ" />
                 <meta name="robots" content={shouldNoIndex ? "noindex, nofollow" : "index, follow"} />
                 <link rel="canonical" href={canonicalUrl} />
                 <meta property="og:type" content="website" />
