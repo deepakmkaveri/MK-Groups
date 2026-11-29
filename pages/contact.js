@@ -5,7 +5,7 @@ import { CONTACT_PHONES } from "@/lib/contact"
 
 const officeAddress = "#105, First & Second Floor, Vidyagiri Layout, Chandra Layout, Bengaluru, Karnataka 560072"
 const directionsUrl = "https://www.google.com/maps/dir/?api=1&destination=Ward%20No.%2039%2C%20HBCS%20Layout%2C%20Chandra%20Layout%2C%20Bengaluru%2C%20Karnataka%20560072"
-const officeMapUrl = "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3888.272116917254!2d77.51733017507635!3d12.954431487359649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDU3JzE2LjAiTiA3N8KwMzEnMTEuNyJF!5e0!3m2!1sen!2sin!4v1794836915427!5m2!1sen!2sin"
+const officeMapUrl = "https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d285.2187038491383!2d77.52001953620261!3d12.954538059397853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1795951543506!5m2!1sen!2sin"
 
 const initialContactValues = {
     name: "",
@@ -418,7 +418,7 @@ export default function Contact() {
                                 src={officeMapUrl}
                                 title="Map showing the MK Group office in Bengaluru"
                                 loading="lazy"
-                                referrerPolicy="no-referrer-when-downgrade"
+                                referrerPolicy="strict-origin-when-cross-origin"
                                 allowFullScreen
                             />
                         </div>
