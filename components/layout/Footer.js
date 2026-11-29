@@ -1,5 +1,6 @@
 import Link from "next/link"
 import Image from "next/image"
+import { CONTACT_PHONES } from "@/lib/contact"
 
 const services = [
     { title: "Real Estate & Construction", href: "/realestate" },
@@ -31,7 +32,7 @@ export default function Footer() {
                             </p>
                             <nav className="mk-footer-social" aria-label="Social media">
                                 <a href="#" aria-label="MK Group on Facebook"><i className="fab fa-facebook-f" /></a>
-                                <a href="#" aria-label="MK Group on Instagram"><i className="fab fa-instagram" /></a>
+                                <a href="https://www.instagram.com/mkgroup__official?avpt=MTRpa2wzdHM4ZGhkcQ==" aria-label="MK Group on Instagram"><i className="fab fa-instagram" /></a>
                                 <a href="#" aria-label="MK Group on LinkedIn"><i className="fab fa-linkedin-in" /></a>
                             </nav>
                         </div>
@@ -58,17 +59,24 @@ export default function Footer() {
 
                         <div className="mk-footer-column mk-footer-contact">
                             <h2>Contact</h2>
-                            <a href="tel:+918147903884">
+                            <div className="mk-footer-phone-list">
                                 <i className="fas fa-phone-alt" aria-hidden="true" />
-                                +91 81479 03884
-                            </a>
+                                <span>
+                                    {CONTACT_PHONES.map((phone, index) => (
+                                        <span key={phone.tel}>
+                                            {index > 0 && ", "}
+                                            <a href={phone.tel}>{phone.display}</a>
+                                        </span>
+                                    ))}
+                                </span>
+                            </div>
                             <a href="mailto:customer_support@mkgroup7.com">
                                 <i className="fas fa-envelope" aria-hidden="true" />
                                 customer_support@mkgroup7.com
                             </a>
                             <address>
                                 <i className="fas fa-map-marker-alt" aria-hidden="true" />
-                                #105, First and Second Floor HBCS Layout, Chandra Layout, Bengaluru, Karnataka 560072
+                                #105, First &amp; Second floor, Vidyagiri Layout, Chandra Layout, Bengaluru, Karnataka 560072
                             </address>
                         </div>
                     </div>
