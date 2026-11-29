@@ -82,7 +82,7 @@ export default function Footer() {
                     </div>
 
                     <div className="mk-footer-bottom">
-                        <p>© {new Date().getFullYear()} MK Groups. All rights reserved.</p>
+                        <p>© {new Date().getFullYear()} MK Group. All rights reserved.</p>
                         <div className="mk-footer-legal">
                             <span>Privacy Policy</span>
                             <span>Terms of Service</span>
