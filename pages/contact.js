@@ -4,7 +4,7 @@ import Layout from "@/components/layout/Layout"
 import { CONTACT_PHONES } from "@/lib/contact"
 
 const officeAddress = "#105, First & Second Floor, Vidyagiri Layout, Chandra Layout, Bengaluru, Karnataka 560072"
-const directionsUrl = "https://www.google.com/maps/dir/?api=1&destination=Ward%20No.%2039%2C%20HBCS%20Layout%2C%20Chandra%20Layout%2C%20Bengaluru%2C%20Karnataka%20560072"
+const directionsUrl = "https://www.google.com/maps/dir/?api=1&destination=12.954538059397853%2C77.52001953620261"
 const officeMapUrl = "https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d285.2187038491383!2d77.52001953620261!3d12.954538059397853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1795951543506!5m2!1sen!2sin"
 
 const initialContactValues = {
