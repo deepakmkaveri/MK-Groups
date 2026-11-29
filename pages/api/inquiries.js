@@ -45,7 +45,7 @@ export default async function handler(req, res) {
         if (secFetchSite && secFetchSite !== "same-origin") {
             return res.status(403).json({ error: "Forbidden." })
         }
-        if (origin && !allowedOrigin.has(origin)) {
+        if (origin && !allowedOrigins.has(origin)) {
             return res.status(403).json({ error: "Forbidden." })
         }
         if (!origin && referer) {
