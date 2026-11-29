@@ -78,7 +78,7 @@ export default function Sidebar() {
                         <li className={isActive.key == 5 ? "menu-item-has-children active" : "menu-item-has-children"} onClick={() => handleToggle(5)}>
                             <Link href="#">Pages</Link>
                             <ul className="sub-menu" style={{ display: `${isActive.key == 5 ? "block" : "none"}` }}>
-                                <li><Link href="/sirvices">Services</Link></li>
+                                <li><Link href="/realestate">Services</Link></li>
                                 <li><Link href="/testimonial">Testimonials</Link></li>
                                 <li><Link href="/faq">Faq</Link></li>
                                 <li><Link href="/404">404 Error</Link></li>
@@ -90,7 +90,7 @@ export default function Sidebar() {
                 </div>
                 <div className="sidebar-contact">
                     <ul className="list-wrap">
-                        <li><Link href="mailto:relandgroup@mail.com">relandgroup@mail.com</Link></li>
+                        <li><Link href="mailto:customer_support@mkgroup7.com">customer_support@mkgroup7.com</Link></li>
                         <li><Link href="tel:0123456789">+7 495 127 5451</Link></li>
                     </ul>
                     <div className="sidebar-social">

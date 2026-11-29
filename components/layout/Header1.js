@@ -14,29 +14,20 @@ export default function Header1({ handleMobileMenu, scroll }) {
                                     <nav className="menu-nav">
                                         <div className="row align-items-center">
                                             <div className="col-xl-2">
-                                                <div className="header-mail">
-                                                    <Link href="mailto:relandgroup@mail.com">relandgroup@mail.com</Link>
+                                                <div className="logo header-logo">
+                                                    <a href="/">
+                                                        <img src="/assets/img/logo/logo.png" alt="Logo" />
+                                                    </a>
                                                 </div>
                                             </div>
                                             <div className="col-xl-8">
                                                 <div className="logo mobile-logo d-none">
                                                     <Link href="/"><img src="/assets/img/logo/logo.png" alt="Logo" /></Link>
-                                                    <Link href="/" className="d-none sticky-logo"><img src="/assets/img/logo/logo02.png" alt="Logo" /></Link>
+                                                    <Link href="/" className="d-none sticky-logo"><img src="/assets/img/logo/logo.png" alt="Logo" /></Link>
                                                 </div>
                                                 <div className="navbar-wrap main-menu d-none d-lg-flex">
                                                     <ul className="navigation">
-                                                        <li className="active menu-item-has-children"><Link href="/#">Home</Link>
-                                                            <ul className="sub-menu">
-                                                                <li className="active"><Link href="/">Home One</Link></li>
-                                                                <li><Link href="/index-2">Home Two</Link></li>
-                                                                <li><Link href="/index-3">Home Three</Link></li>
-                                                                <li><Link href="/index-4">Home Four</Link></li>
-                                                                <li><Link href="/index-5">Home Five</Link></li>
-                                                                <li><Link href="/index-6">Home Six</Link></li>
-                                                                <li><Link href="/index-7">Home Seven</Link></li>
-                                                                <li><Link href="/index-8">Home Eight</Link></li>
-                                                            </ul>
-                                                        </li>
+                                                        <li className="active menu-item-has-children"><Link href="/#">Home</Link></li>
                                                         <li className="menu-item-has-children"><Link href="/#">About</Link>
                                                             <ul className="sub-menu">
                                                                 <li><Link href="/overview">Overview</Link></li>
@@ -54,24 +45,10 @@ export default function Header1({ handleMobileMenu, scroll }) {
                                                             </ul>
                                                         </li>
                                                     </ul>
-                                                    <div className="logo">
-                                                        <Link href="/"><img src="/assets/img/logo/logo.png" alt="Logo" /></Link>
-                                                    </div>
-                                                    <div className="logo d-none">
-                                                        <Link href="/"><img src="/assets/img/logo/logo02.png" alt="Logo" /></Link>
-                                                    </div>
                                                     <ul className="navigation right">
-                                                        <li className="menu-item-has-children"><Link href="/#">blog</Link>
-                                                            <ul className="sub-menu">
-                                                                <li><Link href="/blog">Blog Grid</Link></li>
-                                                                <li><Link href="/blog-sidebar">Blog Grid Sidebar</Link></li>
-                                                                <li><Link href="/blog-list">Blog Standard</Link></li>
-                                                                <li><Link href="/blog/1">Blog Single</Link></li>
-                                                            </ul>
-                                                        </li>
                                                         <li className="menu-item-has-children"><Link href="/#">Pages</Link>
                                                             <ul className="sub-menu">
-                                                                <li><Link href="/sirvices">Services</Link></li>
+                                                                <li><Link href="/realestate">Services</Link></li>
                                                                 <li><Link href="/testimonial">Testimonials</Link></li>
                                                                 <li><Link href="/faq">Faq</Link></li>
                                                                 <li><Link href="/404">404 Error</Link></li>

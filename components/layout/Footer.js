@@ -1,80 +1,87 @@
 import Link from "next/link"
+import Image from "next/image"
 
-export default function Footer1({ }) {
+const services = [
+    { title: "Real Estate & Construction", href: "/realestate" },
+    { title: "Interior Design", href: "/realestate#services" },
+    { title: "Coworking Spaces", href: "/coworking" },
+    { title: "Contact our team", href: "/contact" },
+]
+
+export default function Footer() {
     return (
-        <>
-            <footer>
-                <div className="footer-area footer-bg">
-                    <div className="container">
-                        <div className="footer-top">
-                            <div className="row">
-                                <div className="col-xl-3 col-md-4 col-sm-5">
-                                    <div className="footer-widget">
-                                        <div className="footer-logo">
-                                            <Link href="/"><img src="/assets/img/logo/logo02.png" alt="" /></Link>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-xl-3 col-md-4 col-sm-7">
-                                    <div className="footer-widget">
-                                        <h2 className="fw-title">Contact</h2>
-                                        <div className="footer-contact">
-                                            <p>1940 El Cajon Blvd, San Diego, <br /> CA 92104, United States</p>
-                                            <ul className="list-wrap">
-                                                <li><Link href="mailto:relandgroup@mail.com">relandgroup@mail.com</Link></li>
-                                                <li><Link href="tel:0123456789">+7 495 127 5451</Link></li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-xl-3 col-md-4 col-sm-5">
-                                    <div className="footer-widget">
-                                        <h2 className="fw-title">Useful links</h2>
-                                        <div className="footer-link">
-                                            <ul className="list-wrap">
-                                                <li><Link href="overview">About Us</Link></li>
-                                                <li><Link href="contact">Terms &amp Conditions</Link></li>
-                                                <li><Link href="contact">Users Guide</Link></li>
-                                                <li><Link href="contact">Support Center</Link></li>
-                                                <li><Link href="contact">Privacy Policy</Link></li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-xl-3 col-md-5 col-sm-7">
-                                    <div className="footer-widget">
-                                        <h2 className="fw-title">newsletter</h2>
-                                        <div className="footer-newsletter">
-                                            <form action="#">
-                                                <input type="email" placeholder="Email address..." />
-                                                <button type="submit"><i className="fas fa-arrow-right" /></button>
-                                            </form>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+        <footer className="mk-footer-shell">
+            <div className="footer-area mk-footer">
+                <div className="container">
+                    <div className="mk-footer-grid">
+                        <div className="mk-footer-brand">
+                            <Link href="/" className="mk-footer-logo" aria-label="MK Groups home — Right Choice. Right Investment.">
+                                <Image
+                                    src="/assets/img/logo/logo.png"
+                                    alt="MK Groups"
+                                    width={1615}
+                                    height={2254}
+                                    sizes="(max-width: 575px) 118px, 138px"
+                                />
+                                <span className="mk-header-tagline">Right Choice. Right Investment.</span>
+                            </Link>
+                            <p>
+                                Premium real estate and flexible workspaces, thoughtfully brought together to help
+                                businesses grow.
+                            </p>
+                            <nav className="mk-footer-social" aria-label="Social media">
+                                <a href="#" aria-label="MK Group on Facebook"><i className="fab fa-facebook-f" /></a>
+                                <a href="#" aria-label="MK Group on Instagram"><i className="fab fa-instagram" /></a>
+                                <a href="#" aria-label="MK Group on LinkedIn"><i className="fab fa-linkedin-in" /></a>
+                            </nav>
                         </div>
-                        <div className="footer-bottom">
-                            <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="copyright-text text-center">
-                                        <p>Copyright © <span>Reland</span> {new Date().getFullYear()}. All Rights Reserved</p>
-                                    </div>
-                                    <div className="footer-social">
-                                        <ul className="list-wrap">
-                                            <li><Link href="#"><i className="fab fa-facebook-f" /></Link></li>
-                                            <li><Link href="#"><i className="fab fa-instagram" /></Link></li>
-                                            <li><Link href="#"><i className="fab fa-twitter" /></Link></li>
-                                            <li><Link href="#"><i className="fab fa-linkedin-in" /></Link></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
+
+                        <nav className="mk-footer-column" aria-label="Quick links">
+                            <h2>Quick links</h2>
+                            <ul>
+                                <li><Link href="/">Home</Link></li>
+                                <li><Link href="/#about">About us</Link></li>
+                                <li><Link href="/realestate">Real Estate</Link></li>
+                                <li><Link href="/coworking">Coworking</Link></li>
+                                <li><Link href="/contact">Contact</Link></li>
+                            </ul>
+                        </nav>
+
+                        <nav className="mk-footer-column" aria-label="Services">
+                            <h2>Services</h2>
+                            <ul>
+                                {services.map((service) => (
+                                    <li key={service.href}><Link href={service.href}>{service.title}</Link></li>
+                                ))}
+                            </ul>
+                        </nav>
+
+                        <div className="mk-footer-column mk-footer-contact">
+                            <h2>Contact</h2>
+                            <a href="tel:+918147903884">
+                                <i className="fas fa-phone-alt" aria-hidden="true" />
+                                +91 81479 03884
+                            </a>
+                            <a href="mailto:customer_support@mkgroup7.com">
+                                <i className="fas fa-envelope" aria-hidden="true" />
+                                customer_support@mkgroup7.com
+                            </a>
+                            <address>
+                                <i className="fas fa-map-marker-alt" aria-hidden="true" />
+                                #105, First and Second Floor HBCS Layout, Chandra Layout, Bengaluru, Karnataka 560072
+                            </address>
+                        </div>
+                    </div>
+
+                    <div className="mk-footer-bottom">
+                        <p>© {new Date().getFullYear()} MK Groups. All rights reserved.</p>
+                        <div className="mk-footer-legal">
+                            <span>Privacy Policy</span>
+                            <span>Terms of Service</span>
                         </div>
                     </div>
                 </div>
-            </footer>
-
-        </>
+            </div>
+        </footer>
     )
 }
