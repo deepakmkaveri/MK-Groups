@@ -27,7 +27,15 @@ export default async function handler(req, res) {
         return res.status(405).json({ error: "Method not allowed." })
     }
 
-    const allowedOrigin = (process.env.NEXT_PUBLIC_SITE_URL || "https://mkgroup7.com").replace(/\/+$/, "")
+    const allowedOrigins = new Set([
+        process.env.NEXT_PUBLIC_SITE_URL || "https://www.mkgroup7.com",
+        "https://mkgroup7.com",
+        "https://www.mkgroup7.com",
+        process.env.VERCEL_PROJECT_PRODUCTION_URL
+            ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+            : "",
+        "https://mk-groups.vercel.app",
+    ].map((value) => value.trim().replace(/\/+$/, "")).filter(Boolean))
     const origin = req.headers.origin
     const referer = req.headers.referer
     const secFetchSite = req.headers["sec-fetch-site"]
@@ -37,11 +45,17 @@ export default async function handler(req, res) {
         if (secFetchSite && secFetchSite !== "same-origin") {
             return res.status(403).json({ error: "Forbidden." })
         }
-        if (origin && origin !== allowedOrigin) {
+        if (origin && !allowedOrigin.has(origin)) {
             return res.status(403).json({ error: "Forbidden." })
         }
-        if (!origin && referer && !referer.startsWith(`${allowedOrigin}/`)) {
-            return res.status(403).json({ error: "Forbidden." })
+        if (!origin && referer) {
+            try {
+                if (!allowedOrigins.has(new URL(referer).origin)) {
+                    return res.status(403).json({ error: "Forbidden." })
+                }
+            } catch {
+                return res.status(403).json({ error: "Forbidden." })
+            }
         }
     }
 
