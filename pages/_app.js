@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react"
 import { useRouter } from "next/router"
+import { Analytics } from "@vercel/analytics/next"
 import Preloader from "@/components/elements/Preloader"
 
 import 'swiper/css'
@@ -62,6 +63,7 @@ function MyApp({ Component, pageProps }) {
         <>
             {loading && <Preloader />}
             <Component {...pageProps} />
+            <Analytics />
         </>
     )
 }
