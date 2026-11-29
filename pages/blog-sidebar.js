@@ -87,7 +87,7 @@ export default function BlogSidebar() {
                                         <div className="bw-social">
                                             <ul className="list-wrap">
                                                 <li><Link href="#"><i className="fab fa-facebook-f" /></Link></li>
-                                                <li><Link href="#"><i className="fab fa-instagram" /></Link></li>
+                                                <li><Link href="https://www.instagram.com/mkgroup__official?avpt=MTRpa2wzdHM4ZGhkcQ=="><i className="fab fa-instagram" /></Link></li>
                                                 <li><Link href="#"><i className="fab fa-twitter" /></Link></li>
                                                 <li><Link href="#"><i className="fab fa-linkedin-in" /></Link></li>
                                             </ul>

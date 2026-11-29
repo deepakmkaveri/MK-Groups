@@ -34,7 +34,7 @@ export default function BlogDetails() {
                                         <div className="blog-details-social">
                                             <ul className="list-wrap">
                                                 <li><Link href="#"><i className="fab fa-facebook-f" /></Link></li>
-                                                <li><Link href="#"><i className="fab fa-instagram" /></Link></li>
+                                                <li><Link href="https://www.instagram.com/mkgroup__official?avpt=MTRpa2wzdHM4ZGhkcQ=="><i className="fab fa-instagram" /></Link></li>
                                                 <li><Link href="#"><i className="fab fa-twitter" /></Link></li>
                                                 <li><Link href="#"><i className="fab fa-linkedin-in" /></Link></li>
                                             </ul>
@@ -192,7 +192,7 @@ export default function BlogDetails() {
                                         <div className="bw-social">
                                             <ul className="list-wrap">
                                                 <li><Link href="#"><i className="fab fa-facebook-f" /></Link></li>
-                                                <li><Link href="#"><i className="fab fa-instagram" /></Link></li>
+                                                <li><Link href="https://www.instagram.com/mkgroup__official?avpt=MTRpa2wzdHM4ZGhkcQ=="><i className="fab fa-instagram" /></Link></li>
                                                 <li><Link href="#"><i className="fab fa-twitter" /></Link></li>
                                                 <li><Link href="#"><i className="fab fa-linkedin-in" /></Link></li>
                                             </ul>

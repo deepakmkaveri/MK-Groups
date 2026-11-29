@@ -70,9 +70,9 @@ export default function Header6({ handleMobileMenu, closeMobileMenu, isMobileMen
                                 <LuxuryMenu />
                             </div>
                             <div className="header-action mk-header-action">
-                                <a className="mk-header-phone" href="tel:+918147903884">
+                                <a className="mk-header-phone" href="tel:9071557733">
                                     <i className="fas fa-phone-alt" aria-hidden="true" />
-                                    <span>+91 81479 03884</span>
+                                    <span>+91 90715 57733</span>
                                 </a>
                                 <Link className="mk-header-cta" href="/contact">
                                     Book a Consultation
@@ -136,18 +136,18 @@ export default function Header6({ handleMobileMenu, closeMobileMenu, isMobileMen
                     <LuxuryMobileMenu onNavigate={closeMenu} />
 
                     <div className="mk-mobile-bottom">
-                        <a className="mk-mobile-phone" href="tel:+918147903884" onClick={closeMenu}>
+                        <a className="mk-mobile-phone" href="tel:9071557733" onClick={closeMenu}>
                             <span className="mk-mobile-phone-icon" aria-hidden="true">
                                 <i className="fas fa-phone-alt" />
                             </span>
                             <span>
                                 <small>Call our team</small>
-                                <strong>+91 81479 03884</strong>
+                                <strong>+91 90715 57733</strong>
                             </span>
                         </a>
                         <div className="mk-mobile-socials" aria-label="Social media">
                             <a aria-label="Facebook" href="#" onClick={closeMenu}><i className="fab fa-facebook-f" /></a>
-                            <a aria-label="Instagram" href="#" onClick={closeMenu}><i className="fab fa-instagram" /></a>
+                            <a aria-label="Instagram" href="https://www.instagram.com/mkgroup__official?avpt=MTRpa2wzdHM4ZGhkcQ==" onClick={closeMenu}><i className="fab fa-instagram" /></a>
                             <a aria-label="LinkedIn" href="#" onClick={closeMenu}><i className="fab fa-linkedin-in" /></a>
                         </div>
                         <Link className="mk-header-cta mk-mobile-cta" href="/contact" onClick={closeMenu}>

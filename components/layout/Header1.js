@@ -60,7 +60,7 @@ export default function Header1({ handleMobileMenu, scroll }) {
                                             </div>
                                             <div className="col-xl-2">
                                                 <div className="header-contact text-end">
-                                                    <Link href="/tel:0123456789">+7 495 127 5451</Link>
+                                                    <Link href="tel:9071557733">+91 90715 57733</Link>
                                                 </div>
                                             </div>
                                         </div>
@@ -80,7 +80,7 @@ export default function Header1({ handleMobileMenu, scroll }) {
                                             <ul className="clearfix list-wrap">
                                                 <li><Link href="/#"><i className="fab fa-facebook-f" /></Link></li>
                                                 <li><Link href="/#"><i className="fab fa-twitter" /></Link></li>
-                                                <li><Link href="/#"><i className="fab fa-instagram" /></Link></li>
+                                                <li><Link href="https://www.instagram.com/mkgroup__official?avpt=MTRpa2wzdHM4ZGhkcQ=="><i className="fab fa-instagram" /></Link></li>
                                                 <li><Link href="/#"><i className="fab fa-linkedin-in" /></Link></li>
                                                 <li><Link href="/#"><i className="fab fa-youtube" /></Link></li>
                                             </ul>

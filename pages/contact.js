@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react"
 import Link from "next/link"
 import Layout from "@/components/layout/Layout"
+import { CONTACT_PHONES } from "@/lib/contact"
 
-const officeAddress = "#105, First and Second Floor HBCS Layout, Chandra Layout, Bengaluru, Karnataka 560072"
+const officeAddress = "#105, First & Second floor, Vidyagiri Layout, Chandra Layout, Bengaluru, Karnataka 560072"
 const directionsUrl = "https://www.google.com/maps/dir/?api=1&destination=Ward%20No.%2039%2C%20HBCS%20Layout%2C%20Chandra%20Layout%2C%20Bengaluru%2C%20Karnataka%20560072"
 const officeMapUrl = "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3888.272116917254!2d77.51733017507635!3d12.954431487359649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDU3JzE2LjAiTiA3N8KwMzEnMTEuNyJF!5e0!3m2!1sen!2sin!4v1794836915427!5m2!1sen!2sin"
 
@@ -136,7 +137,7 @@ export default function Contact() {
         <Layout
             headerStyle={6}
             headTitle="Contact MK Groups | Bengaluru Real Estate & Coworking"
-            seoDescription="Contact MK Groups in Bengaluru for real estate, construction, interior design, commercial property, and coworking enquiries. Call +91 81479 03884."
+            seoDescription="Contact MK Groups in Bengaluru for real estate, construction, interior design, commercial property, and coworking enquiries. Call 9071557733."
             canonicalPath="/contact"
             ogTitle="Contact MK Groups in Bengaluru"
             ogDescription="Speak with MK Groups about real estate, construction, interiors, commercial property, and coworking spaces in Bengaluru."
@@ -166,15 +167,22 @@ export default function Contact() {
                             </p>
 
                             <div className="mk-contact-details">
-                                <a className="mk-contact-detail" href="tel:+918147903884">
+                                <div className="mk-contact-detail">
                                     <span className="mk-contact-detail-icon" aria-hidden="true">
                                         <i className="fas fa-phone-alt" />
                                     </span>
                                     <span>
                                         <small>Call our team</small>
-                                        <strong>+91 81479 03884</strong>
+                                        <strong className="mk-contact-phone-list">
+                                            {CONTACT_PHONES.map((phone, index) => (
+                                                <span key={phone.tel}>
+                                                    {index > 0 && ", "}
+                                                    <a href={phone.tel} aria-label={`Call ${phone.display}`}>{phone.display}</a>
+                                                </span>
+                                            ))}
+                                        </strong>
                                     </span>
-                                </a>
+                                </div>
                                 <a className="mk-contact-detail" href="mailto:customer_support@mkgroup7.com">
                                     <span className="mk-contact-detail-icon" aria-hidden="true">
                                         <i className="fas fa-envelope" />
@@ -201,7 +209,7 @@ export default function Contact() {
                                 </span>
                                 <span>
                                     <small>Business hours</small>
-                                    <strong>Monday–Saturday, 9:30 AM–6:00 PM IST</strong>
+                                    <strong>Always Open • 24 Hours • 7 Days a Week</strong>
                                 </span>
                             </div>
 
@@ -376,23 +384,30 @@ export default function Contact() {
                                 <i className="fas fa-map-marker-alt" aria-hidden="true" />
                                 <address>{officeAddress}</address>
                             </div>
-                            <a className="mk-location-detail" href="tel:+918147903884">
+                            <div className="mk-location-detail mk-location-phone-list">
                                 <i className="fas fa-phone-alt" aria-hidden="true" />
-                                <span>+91 81479 03884</span>
-                            </a>
+                                <span>
+                                    {CONTACT_PHONES.map((phone, index) => (
+                                        <span key={phone.tel}>
+                                            {index > 0 && ", "}
+                                            <a href={phone.tel} aria-label={`Call ${phone.display}`}>{phone.display}</a>
+                                        </span>
+                                    ))}
+                                </span>
+                            </div>
                             <a className="mk-location-detail" href="mailto:customer_support@mkgroup7.com">
                                 <i className="fas fa-envelope" aria-hidden="true" />
                                 <span>customer_support@mkgroup7.com</span>
                             </a>
                             <div className="mk-location-hours">
                                 <i className="far fa-clock" aria-hidden="true" />
-                                <span><strong>Working hours</strong>Monday–Saturday, 9:30 AM–6:00 PM IST</span>
+                                <span><strong>Working hours</strong>Always Open • 24 Hours • 7 Days a Week</span>
                             </div>
                             <div className="mk-location-actions">
                                 <a className="mk-location-button" href={directionsUrl} target="_blank" rel="noopener noreferrer">
                                     Quick directions <i className="fas fa-external-link-alt" aria-hidden="true" />
                                 </a>
-                                <a className="mk-location-button mk-location-button-secondary" href="tel:+918147903884">
+                                <a className="mk-location-button mk-location-button-secondary" href="tel:+919071557733">
                                     Call us
                                 </a>
                             </div>

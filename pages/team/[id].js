@@ -35,13 +35,13 @@ const TeamDetails = ({ team }) => {
                                             <div className="td-contact">
                                                 <ul className="list-wrap">
                                                     <li><Link href="mailto:johanjohnson@mail.com">johanjohnson@mail.com</Link></li>
-                                                    <li><Link href="tel:0123456789">+7 875 647 6689</Link></li>
+                                                    <li><Link href="tel:9071557733">+91 90715 57733</Link></li>
                                                 </ul>
                                             </div>
                                             <div className="td-social">
                                                 <ul className="list-wrap">
                                                     <li><Link href="#"><i className="fab fa-facebook-f" /></Link></li>
-                                                    <li><Link href="#"><i className="fab fa-instagram" /></Link></li>
+                                                    <li><Link href="https://www.instagram.com/mkgroup__official?avpt=MTRpa2wzdHM4ZGhkcQ=="><i className="fab fa-instagram" /></Link></li>
                                                     <li><Link href="#"><i className="fab fa-twitter" /></Link></li>
                                                     <li><Link href="#"><i className="fab fa-linkedin-in" /></Link></li>
                                                 </ul>

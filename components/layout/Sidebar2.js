@@ -21,7 +21,7 @@ export default function Sidebar2({ isBurgerMenu, handleBurgerMenu }) {
                     </div>
                     <ul className="list-wrap">
                         <li><Link href="mailto:customer_support@mkgroup7.com">customer_support@mkgroup7.com</Link></li>
-                        <li><Link href="tel:0123456789">+7 495 127 5451</Link></li>
+                        <li><Link href="tel:9071557733">+91 90715 57733</Link></li>
                     </ul>
                 </div>
                 <div className="sidebar-logo">
