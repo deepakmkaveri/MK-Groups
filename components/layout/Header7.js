@@ -16,7 +16,7 @@ export default function Header7({ handleMobileMenu, scroll }) {
                             <div className="col-lg-6">
                                 <div className="header-top-right">
                                     <ul className="list-wrap">
-                                        <li><Link href="mailto:relandgroup@mail.com">relandgroup@mail.com</Link></li>
+                                        <li><Link href="mailto:customer_support@mkgroup7.com">customer_support@mkgroup7.com</Link></li>
                                         <li><Link href="tel:0123456789">+7 495 127 5451</Link></li>
                                     </ul>
                                 </div>
@@ -79,7 +79,7 @@ export default function Header7({ handleMobileMenu, scroll }) {
                                                 </li>
                                                 <li className="menu-item-has-children"><Link href="#">Pages</Link>
                                                     <ul className="sub-menu">
-                                                        <li><Link href="sirvices">Services</Link></li>
+                                                        <li><Link href="/realestate">Services</Link></li>
                                                         <li><Link href="testimonial">Testimonials</Link></li>
                                                         <li><Link href="faq">Faq</Link></li>
                                                         <li><Link href="error">404 Error</Link></li>
